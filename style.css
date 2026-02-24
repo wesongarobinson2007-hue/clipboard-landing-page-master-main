@@ -86,11 +86,11 @@ footer.Cliplogo {
 .logo {
     width: 100px;
     height: 100px;
-    margin-bottom: 20px;
     align-items: center;
     justify-content: center;
     display: flex;
     text-align: center;
+    margin: 100px;
 
 }
 
@@ -100,6 +100,7 @@ section.Robinson {
     align-items: center;
     padding: 50px 20px;
     background-color: hsl(240, 20%, 95%);
+    justify-content: center;
 }
 
 section.Robinson h2 {
