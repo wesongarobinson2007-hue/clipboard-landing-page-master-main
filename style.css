@@ -87,10 +87,11 @@ footer.Cliplogo {
     width: 100px;
     height: 100px;
     align-items: center;
-    justify-content: center;
+    justify-content: flex-end;
     display: flex;
     text-align: center;
-    margin: 100px;
+    padding-right: 30px;
+
 
 }
 
